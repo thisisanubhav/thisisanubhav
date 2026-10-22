@@ -65,33 +65,6 @@ I like learning by building, breaking things, fixing them, and then figuring out
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
 
----
-
-## 🧠 How I Think About Engineering
-
-> **Understand first. Build second. Optimize third.**
-
-I care about the things beneath the surface:
-
-**Performance · Scalability · Reliability · Concurrency · APIs · Databases · System Design**
-
-Because good software isn't just code that works.
-
-It's code that **keeps working when the problem gets bigger.**
-
----
-
-## 🌐 Find Me Around the Internet
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sinha-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/anubhav-sinha-a70019287/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-thisisanubhav-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/thisisanubhav)
-
-[![Email](https://img.shields.io/badge/Gmail-sinha.anubhav2003%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:sinha.anubhav2003@gmail.com)
-
-</div>
 
 ---
 
