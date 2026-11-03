@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Anubhav Sinha
 
-### Software Engineer • Backend Developer • Systems Enthusiast
+### Software Engineer  • Systems Enthusiast
 
 **I turn ideas into code, problems into systems, and curiosity into things that work.**
 
