@@ -72,6 +72,18 @@ I like learning by building, breaking things, fixing them, and then figuring out
 
  
 <!-- PR-LIST:START -->
+| | Repo | Title | Tech |
+|---|---|---|---|
+| 🟣 | [metacall/meta-ast#166](https://github.com/metacall/meta-ast/pull/166) | fix(language): resolve parent-relative Ruby require_relative imports | Rust, JavaScript |
+| 🟣 | [agentrail-co/software-factory#480](https://github.com/agentrail-co/software-factory/pull/480) | Enable on-device dictation in the iOS session composer | TypeScript, Go, Swift |
+| 🟣 | [OrchestratorInc/agent-orchestrator#12762](https://github.com/OrchestratorInc/agent-orchestrator/pull/12762) | fix(mobile): report the fixed tunnel refusal reason | TypeScript, Go, JavaScript |
+| 🟣 | [fossasia/badgemagic-rs#159](https://github.com/fossasia/badgemagic-rs/pull/159) | fix: make Brightness survive a serde round trip | Rust |
+| 🟣 | [fossasia/badgemagic-rs#161](https://github.com/fossasia/badgemagic-rs/pull/161) | fix(cli): return errors instead of panicking on tall bitmaps and bad GIFs | Rust |
+| 🟣 | [agentrail-co/software-factory#222](https://github.com/agentrail-co/software-factory/pull/222) | fix(hosted): __Host- cookie prefix and web session list/revoke | TypeScript, Go, Swift |
+| 🟣 | [agentrail-co/software-factory#196](https://github.com/agentrail-co/software-factory/pull/196) | feat(model-proxy): add a gemini upstream for Gemini CLI runs | TypeScript, Go, Swift |
+| 🟣 | [agentrail-co/software-factory#258](https://github.com/agentrail-co/software-factory/pull/258) | chore(install): keep the enrollment token off the enroll child's argv (#134) | TypeScript, Go, Swift |
+| 🟣 | [agentrail-co/software-factory#294](https://github.com/agentrail-co/software-factory/pull/294) | fix(install): pin the published installer to a staged release instead of mutable latest (#118) | TypeScript, Go, Swift |
+| 🟣 | [agentrail-co/software-factory#191](https://github.com/agentrail-co/software-factory/pull/191) | feat(model-proxy): support multi-segment model ids for OpenRouter and vLLM | TypeScript, Go, Swift |
 <!-- PR-LIST:END -->
  
 ---
