@@ -5,7 +5,7 @@ const TOKEN = process.env.GITHUB_TOKEN;
 const COUNT = 10;       // rows to show
 const PER_REPO = 99;    // max PRs per repo (99 = no cap, pure chronological)
 const TOP_LANGS = 3;
-const LOGO_SIZE = 28;   // org logo width in px
+const LOGO_SIZE = 45;   // org logo width in px
 
 const gh = (url) =>
   fetch(url, {
